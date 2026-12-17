@@ -1,0 +1,6 @@
+# Microsoft Word temporary files
+~$*.docx
+
+# Windows system files
+desktop.ini
+Thumbs.db

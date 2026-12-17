@@ -1,0 +1,273 @@
+# PROJECT 01 — ENTERPRISE NETWORK INFRASTRUCTURE
+
+**Field:** Computer Networking  
+**Level:** Beginner  
+**Difficulty:** Beginner to Intermediate  
+**Development Environment:** Cisco Packet Tracer  
+**Project Type:** Network Design, Implementation and Troubleshooting
+
+---
+
+## 1. Project Overview
+
+A fictional company intends to implement a Local Area Network (LAN) infrastructure that enables communication between its different departments while ensuring organization, segmentation, availability and communication security.
+
+The company is divided into three departments:
+
+- Administration;
+- Engineering;
+- Human Resources.
+
+There is also a centralized server infrastructure responsible for providing network services to the different departments.
+
+Your responsibility is to design, implement, configure and test the entire network infrastructure using networking equipment and technologies.
+
+The project should represent a small enterprise network infrastructure, following principles commonly used in real-world corporate networks.
+
+## 2. Main Objectives
+
+The objective is to develop practical skills in the following areas:
+
+- Network planning and design;
+- IPv4 addressing;
+- Subnetting and CIDR;
+- Ethernet and MAC addressing;
+- Switching and VLANs;
+- IEEE 802.1Q trunking;
+- Routing and Inter-VLAN Routing;
+- DHCP and DNS;
+- NAT;
+- Access Control Lists (ACLs);
+- Troubleshooting;
+- Network traffic analysis.
+
+By the end of the project, you should understand how different devices and protocols work together to provide a functional network infrastructure.
+
+## 3. Infrastructure Requirements
+
+The network must include the following equipment:
+
+| Device | Quantity |
+|---|---:|
+| Enterprise Router | 1 |
+| ISP Router | 1 |
+| Network Switches | 2 |
+| Computers | 6 |
+| Server | 1 |
+
+### Infrastructure Organization
+
+Each department must have two computers.
+
+The network must be logically segmented using VLANs, ensuring that not all devices belong to the same broadcast domain.
+
+The server must provide centralized network services.
+
+The enterprise router must handle communication between the different networks and provide connectivity to the external network simulated by the ISP router.
+
+## 4. IP Addressing Plan
+
+The infrastructure will use the following private IPv4 address block:
+
+**192.168.10.0/24**
+
+You must divide this address block into subnetworks using Variable Length Subnet Masking (VLSM), according to the following requirements:
+
+| Department | VLAN ID | Subnetwork | Default Gateway |
+|---|---:|---|---|
+| Administration | 10 | 192.168.10.0/26 | 192.168.10.1 |
+| Engineering | 20 | 192.168.10.64/26 | 192.168.10.65 |
+| Human Resources | 30 | 192.168.10.128/26 | 192.168.10.129 |
+| Servers | 40 | 192.168.10.192/28 | 192.168.10.193 |
+
+You must identify:
+
+- Network Address;
+- Subnet Mask;
+- Default Gateway;
+- First Usable Address;
+- Last Usable Address;
+- Broadcast Address.
+
+Infrastructure devices and servers must be assigned IP addresses in an organized manner.
+
+## 5. Mandatory Technologies and Protocols
+
+### 5.1. Ethernet and Switching
+
+- Ethernet;
+- MAC Addresses;
+- Switching;
+- VLANs;
+- IEEE 802.1Q;
+- Access Ports;
+- Trunk Ports.
+
+### 5.2. Routing
+
+- IPv4;
+- Routing;
+- Default Gateway;
+- Inter-VLAN Routing;
+- Router-on-a-Stick.
+
+### 5.3. Network Services
+
+- DHCP;
+- DNS;
+- ARP;
+- ICMP.
+
+### 5.4. Network Security
+
+- Access Control Lists (ACLs);
+- NAT;
+- Network Segmentation.
+
+### 5.5. Network Troubleshooting
+
+- Ping;
+- Traceroute;
+- ARP inspection;
+- Routing Table Verification;
+- VLAN Verification;
+- Packet Analysis.
+
+## 6. Implementation Phases
+
+### Phase 1 — Network Design
+
+Design the network infrastructure.
+
+Tasks:
+- Build the logical network diagram;
+- Identify the required devices;
+- Define the physical connections;
+- Define the VLANs;
+- Calculate the subnetworks;
+- Create the IP addressing table.
+
+### Phase 2 — Switching Configuration
+
+Configure the network switches.
+
+Tasks:
+- Create the VLANs;
+- Assign interfaces to the corresponding VLANs;
+- Configure Access Ports;
+- Configure Trunk Ports;
+- Implement IEEE 802.1Q;
+- Verify network segmentation.
+
+### Phase 3 — Routing Configuration
+
+Configure the enterprise router.
+
+Tasks:
+- Create subinterfaces;
+- Configure 802.1Q encapsulation;
+- Configure the default gateways;
+- Implement Inter-VLAN Routing;
+- Configure the connection to the ISP router;
+- Test communication between subnetworks.
+
+### Phase 4 — Network Services
+
+Configure the centralized network services.
+
+Tasks:
+- Configure DHCP;
+- Create address pools for each department;
+- Configure DNS;
+- Configure client network parameters;
+- Test automatic IP address assignment;
+- Test name resolution.
+
+### Phase 5 — Network Security
+
+Implement basic network security mechanisms.
+
+Tasks:
+- Configure NAT;
+- Create ACLs;
+- Restrict selected communications between departments;
+- Ensure that required services remain accessible;
+- Validate traffic control rules.
+
+### Phase 6 — Network Troubleshooting
+
+Test the infrastructure and identify potential problems.
+
+Tasks:
+- Test connectivity between computers;
+- Test communication between VLANs;
+- Verify ARP resolution;
+- Analyze ICMP messages;
+- Check routing tables;
+- Identify and correct configuration issues.
+
+### Phase 7 — Documentation
+
+Produce the technical documentation for the project.
+
+The documentation must include:
+- Final network diagram;
+- Equipment inventory;
+- VLAN table;
+- IP addressing table;
+- Router and switch configurations;
+- Network services configuration;
+- Security rules;
+- Test results;
+- Problems encountered and their respective solutions.
+
+## 7. Functional Requirements
+
+The infrastructure must meet the following requirements:
+
+1. All computers must automatically obtain an IP address through DHCP.
+2. Each department must belong to its own VLAN.
+3. Computers must be able to communicate with their respective default gateways.
+4. Communication between authorized VLANs must be possible.
+5. Computers must be able to resolve domain names through the DNS server.
+6. The enterprise router must be able to forward traffic to the ISP router.
+7. The infrastructure must implement NAT to enable communication with the simulated external network.
+8. ACLs must prevent communications defined as unauthorized.
+9. Essential services must remain accessible after the security rules have been implemented.
+
+## 8. Evaluation Criteria
+
+The project will be considered complete when:
+
+- The network topology is correctly implemented;
+- The IP addressing plan is correct;
+- VLANs are configured;
+- Trunking is operational;
+- Inter-VLAN Routing is operational;
+- DHCP and DNS are functional;
+- NAT is correctly configured;
+- ACLs enforce the defined security policies;
+- Connectivity tests are successful;
+- Technical documentation is complete.
+
+## 9. Deliverables
+
+The following files must be available at the end of the project:
+
+1. Cisco Packet Tracer `.pkt` file;
+2. Network infrastructure diagram;
+3. IP addressing plan document;
+4. Device configuration document;
+5. Technical implementation and troubleshooting report.
+
+## 10. Additional Challenges
+
+After completing the main implementation, the following possibilities should be explored:
+
+- Implement redundancy between switches;
+- Investigate the operation of the Spanning Tree Protocol (STP);
+- Implement a second server network;
+- Investigate the differences between static and dynamic routing;
+- Study how the infrastructure could be migrated to IPv6.
+
+These challenges are optional and are not part of the core project requirements.
