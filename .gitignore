@@ -1,5 +1,6 @@
 # Microsoft Word temporary files
 ~$*.docx
+~W*.tmp
 
 # Windows system files
 desktop.ini
